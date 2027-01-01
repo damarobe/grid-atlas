@@ -47,4 +47,12 @@ function route(){
  A.innerHTML=p==='study'&&R[i]?study(R[i]):p==='term'&&M[i]?concept(M[i]):p==='table'&&T[i]?pageTitle(link('tables','Tables')+' / T'+pad(i+1),T[i].name,S[T[i].s])+tab(i)+tags([i>0?tablelink(i-1):'',i<86?tablelink(i+1):'']):p==='tables'?pageTitle('Source index','Review tables')+S.map((s,j)=>T.some(t=>t.s===j)?head(s)+T.map((t,k)=>t.s===j?list('table/'+k,pad(k+1),t.name):'').join(''):'').join(''):p==='topics'?pageTitle('Classification','Problems, tasks & methods','Open any entry to trace it to the review tables and related literature.')+taxonomy(sets[i]?i:0):p==='glossary'?pageTitle('Dictionary','Glossary & subject index')+M.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(m=>list('term/'+m.id,'↗',m.name+' — '+(m.desc||T[m.refs[0][0]].r[m.refs[0][1]][1]))).join(''):p==='about'?about():p==='figures'?pageTitle('Visual index','66 ways to explore the review','Figures 20–32 use a separate literature retrieval experiment. Evidence screens identify reporting signals and missing assessments.')+hubs.map(([j,h])=>head(h)+F.map((f,k)=>hub(k+1)===h?list('fig/'+(k+1),pad(k+1),f):'').join('')).join(''):home()
  if($('#hero'))hero()
 }
-onhashchange=route;$('#search').oninput=e=>e.target.value?searchAtlas(e.target.value):route();onkeydown=e=>{if(e.key==='/'&&e.target.tagName!=='INPUT'){e.preventDefault();$('#search').focus()}if(e.key==='Escape')route()}
+onhashchange=route;
+document.addEventListener?.('click',e=>{
+ const a=e.target.closest?.('a[href^="#"]')
+ if(!a||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.defaultPrevented)return
+ e.preventDefault()
+ location.hash=a.hash
+ route()
+})
+$('#search').oninput=e=>e.target.value?searchAtlas(e.target.value):route();onkeydown=e=>{if(e.key==='/'&&e.target.tagName!=='INPUT'){e.preventDefault();$('#search').focus()}if(e.key==='Escape')route()}
