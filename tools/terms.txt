@@ -1,0 +1,45 @@
+PPO|Proximal policy optimization limits policy updates while learning decisions such as joint power procurement and job scheduling.
+ADMM|The alternating direction method of multipliers coordinates local optimization problems through shared constraints.
+KNN–SVM|A hybrid solar forecasting model combines nearest-neighbour comparisons and a support vector machine.|knn
+Skill-driven sampling|Selects forecast training examples using predictive skill to limit computation.|skill.driven
+Data purification|Values observations before filtering inputs for downstream dispatch decisions.
+Virtual battery|Models the ability to defer and recover flexible demand as an energy buffer with deadlines.|virtual batter
+Digital twin|A computational representation updated from operational data to evaluate decisions before applying them.|digital twin
+Campus microgrid|Local generation, storage and critical loads coordinated at a shared grid connection. Islanded operation requires independent balancing.|micro.grid|microgrid
+Edge–cloud architecture|Partitions tasks between nearby devices and central facilities according to latency, capacity and energy constraints.|edge.cloud
+VPP|A virtual power plant aggregates distributed resources for coordinated grid services.|virtual power plant|vpp
+EMS|An energy management system schedules assets using telemetry, forecasts and operating constraints.|energy management system|ems
+Federated learning|Participants update a shared model while retaining local training observations.
+LSTM|Long short-term memory networks use gates to retain information across time steps.|lstm|long short.term memory
+XGBoost|Gradient-boosted decision trees fit successive corrections to a prediction.|xgboost|xgb
+LSTM–XGBoost|Hybrid predictor combining recurrent sequence modelling with boosted trees.|lstm.xg
+GAN|A generative adversarial network trains a generator against a discriminator, for example to augment rare fault data.|generative adversarial|gan
+CFWS|A deep reinforcement learning framework for workload scheduling with energy cost and carbon objectives.
+GenX|A capacity expansion model used to examine generation portfolios under changing demand.
+Reinforcement learning|An agent learns actions from rewards received through interaction with an environment.|reinforcement learning|drl
+Deep learning|Multilayer neural networks learn representations from observations such as sky images or load histories.
+Predict-then-optimize|Forecasts uncertain inputs first and then solves a decision problem with those estimates.
+Unit commitment|Schedules generator availability across periods while observing operating limits.
+Demand response|Changes electrical load relative to a baseline in response to grid needs or prices.
+DVFS|Dynamic voltage and frequency scaling trades power draw against execution speed.
+PPA|A power purchase agreement contracts for electricity over a specified period.|ppa|power purchase agreement
+REC|A renewable energy certificate represents generation attributes used in market-based claims.|renewable energy certificate|rec
+UPS|An uninterruptible power supply bridges outages. Dispatch for other uses must preserve backup reserves.
+BESS|A battery energy storage system couples cells, controls and power conversion.|battery energy storage|bess
+CFE|Carbon-free energy. Hourly matching compares eligible supply with demand for each hour.|carbon.free energy|cfe
+GPU|Graphics processing unit, a parallel processor commonly used for model training and inference.
+TPU|Tensor processing unit, an accelerator designed for tensor operations.
+LLM|Large language model. Training and serving have different latency and power requirements.|large language model|llm
+SLA|A service-level agreement defines obligations such as response time and availability.|service.level agreement|sla
+QoS|Quality of service includes latency, reliability and throughput.|quality of service|qos
+DER|Distributed energy resources include local generation and storage.|distributed energy resource|der
+PRISMA|Reporting guidance for systematic reviews. The manuscript adapts its screening logic.
+MILP|Mixed-integer linear programming combines linear constraints with discrete and continuous decisions.|milp|mixed.integer linear
+MPC|Model-predictive control repeatedly solves a finite-horizon problem and implements its first action.|model.predictive control|mpc
+LCA|Life-cycle assessment considers impacts across production, use and disposal.|life.?cycle assessment|lca
+PUE|Power usage effectiveness divides facility energy by IT energy.
+CUE|Carbon usage effectiveness relates operational carbon emissions to IT energy.
+WUE|Water usage effectiveness relates water consumption to IT energy.
+Net zero|Residual emissions within a declared boundary are balanced by removals after reduction.|net.zero
+Spatiotemporal load balancing|Coordinates when and where workloads run within transmission, network and service constraints.|spatio.?temporal|geo.distributed
+Power-flow modelling|Evaluates how an injection or withdrawal changes flows and voltages on a network.|power.flow
